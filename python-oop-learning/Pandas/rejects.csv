@@ -1,0 +1,13 @@
+order_id,customer_id,order_date,region,category,product,quantity,unit_price,payment_method,status,rating,reason
+1149,C077,2026-09-21,North,Grocery,Coffee,0,900,Cash,Delivered,3.0,Invalid quantity
+1175,C060,2026-09-26,South,Grocery,Honey,2,999999,Card,Delivered,,Invalid unit_price
+1300,C067,2026-10-15,East,Clothing,Jeans,-1,2200,Wallet,Delivered,4.0,Invalid quantity
+1315,C050,2026-10-19,North,Clothing,Sneakers,-2,6500,Card,Delivered,5.0,Invalid quantity
+1341,,2026-10-24,East,Grocery,Honey,2,1100,Cash,Cancelled,,Missing customer_id
+1363,C008,2026-10-27,West,Grocery,Rice 5kg,7,999999,Wallet,Delivered,3.0,Invalid unit_price
+1369,C054,2026-10-29,South,Electronics,Charger,-2,1500,Card,Delivered,2.0,Invalid quantity
+1374,,2026-10-29,East,Clothing,Sneakers,2,6500,Cash,Delivered,2.0,Missing customer_id
+1403,C088,2026-11-02,West,Home,Kettle,0,3200,Cash,Delivered,5.0,Invalid quantity
+1509,,2026-11-15,East,Grocery,Olive Oil,4,1800,Wallet,Delivered,3.0,Missing customer_id
+1520,C015,2026-11-16,North,Grocery,Coffee,1,999999,Card,Cancelled,,Invalid unit_price
+1610,C016,2026-11-29,South,Electronics,Earbuds,-2,3500,Card,Delivered,4.0,Invalid quantity

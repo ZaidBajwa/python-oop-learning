@@ -1,0 +1,609 @@
+order_id,customer_id,order_date,region,category,product,quantity,unit_price,payment_method,status,rating
+1001,C075,2026-09-01,South,Electronics,Charger,4,1500,Card,Delivered,
+1002,C075,2026-09-01,South,Clothing,Jacket,1,5500,Cash,Delivered,5.0
+1003,C047,2026-09-01,West,Electronics,Earbuds,1,3500,Card,Cancelled,
+1004,C135,2026-09-01,North,Home,Bedsheet,3,2500,Card,Delivered,5.0
+1005,C090,2026-09-01,East,Electronics,Earbuds,2,3500,Cash,Cancelled,
+1006,C021,2026-09-01,East,Electronics,Smartwatch,1,12000,Card,Delivered,4.0
+1007,C112,2026-09-01,West,Grocery,Honey,2,1100,Card,Returned,3.0
+1008,C082,2026-09-01,South,Electronics,Headphones,3,3000,Card,Delivered,2.0
+1009,C127,2026-09-02,East,Grocery,Honey,6,1100,Card,Delivered,5.0
+1010,C065,2026-09-02,North,Clothing,Sneakers,1,6500,Cash,Delivered,3.0
+1011,C098,2026-09-02,East,Home,Kettle,2,3200,Cash,Delivered,4.0
+1012,C012,2026-09-03,South,Clothing,Jacket,1,5500,Wallet,Delivered,3.0
+1013,C067,2026-09-03,East,Electronics,Charger,2,1500,Wallet,Delivered,5.0
+1014,C040,2026-09-03,South,Grocery,Tea,1,600,Card,Delivered,5.0
+1015,C080,2026-09-03,South,Clothing,T-shirt,2,1200,Cash,Delivered,
+1016,C008,2026-09-03,West,Grocery,Coffee,5,900,Wallet,Delivered,4.0
+1017,C053,2026-09-03,West,Electronics,Power Bank,2,4500,Card,Cancelled,
+1018,C040,2026-09-03,South,Grocery,Olive Oil,2,1800,Cash,Delivered,5.0
+1019,C030,2026-09-03,East,Clothing,Sneakers,2,6500,Card,Returned,3.0
+1020,C100,2026-09-03,East,Grocery,Coffee,2,900,Wallet,Delivered,
+1021,C132,2026-09-04,South,Electronics,Charger,4,1500,Card,Delivered,3.0
+1022,C138,2026-09-04,South,Clothing,Jacket,2,5500,Card,Cancelled,
+1023,C137,2026-09-04,West,Home,Bedsheet,3,2500,Cash,Delivered,5.0
+1024,C098,2026-09-04,East,Clothing,Sneakers,1,6500,Card,Returned,2.0
+1025,C134,2026-09-04,West,Grocery,Tea,4,600,Cash,Delivered,5.0
+1026,C083,2026-09-04,North,Electronics,Power Bank,1,4500,Card,Delivered,5.0
+1027,C120,2026-09-04,West,Home,Bedsheet,2,2500,Wallet,Delivered,3.0
+1028,C069,2026-09-04,East,Home,Lamp,1,2800,Wallet,Returned,1.0
+1029,C048,2026-09-05,North,Home,Kettle,1,3200,Card,Delivered,5.0
+1030,C008,2026-09-05,West,Grocery,Coffee,1,900,Wallet,Returned,5.0
+1031,C074,2026-09-05,West,Clothing,Jacket,2,5500,Cash,Delivered,5.0
+1032,C025,2026-09-05,West,Electronics,Power Bank,2,4500,Wallet,Delivered,4.0
+1033,C067,2026-09-05,East,Grocery,Honey,2,1100,Card,Delivered,4.0
+1034,C027,2026-09-05,East,Clothing,Socks,1,300,Card,Delivered,5.0
+1035,C113,2026-09-05,South,Home,Lamp,2,2800,Card,Delivered,
+1036,C054,2026-09-06,South,Grocery,Olive Oil,3,1800,Card,Delivered,4.0
+1037,C082,2026-09-06,South,Electronics,Earbuds,1,3500,Card,Cancelled,
+1038,C019,2026-09-06,East,Grocery,Coffee,6,900,Wallet,Delivered,4.0
+1039,C030,2026-09-06,East,Electronics,Headphones,1,3000,Card,Delivered,5.0
+1040,C081,2026-09-06,West,Clothing,Sneakers,1,6500,Cash,Delivered,4.0
+1041,C098,2026-09-06,East,Electronics,Power Bank,1,4500,Cash,Delivered,5.0
+1042,C067,2026-09-06,East,Grocery,Tea,6,600,Cash,Delivered,
+1043,C099,2026-09-06,South,Electronics,Charger,1,1500,Cash,Returned,2.0
+1044,C033,2026-09-07,East,Clothing,Socks,1,300,Cash,Delivered,2.0
+1045,C032,2026-09-07,North,Electronics,Power Bank,1,4500,Card,Delivered,5.0
+1046,C031,2026-09-07,South,Grocery,Tea,3,600,Card,Delivered,5.0
+1047,C070,2026-09-07,East,Home,Cushion,2,900,Wallet,Delivered,
+1048,C053,2026-09-07,West,Home,Mug,1,400,Cash,Delivered,5.0
+1049,C023,2026-09-07,North,Electronics,Headphones,1,3000,Cash,Delivered,
+1050,C088,2026-09-08,West,Clothing,T-shirt,2,1200,Wallet,Delivered,5.0
+1051,C106,2026-09-08,West,Clothing,Sneakers,1,6500,Card,Delivered,5.0
+1052,C110,2026-09-08,West,Electronics,Charger,3,1500,Wallet,Cancelled,
+1053,C125,2026-09-08,East,Home,Mug,4,400,Card,Delivered,4.0
+1054,C012,2026-09-08,East,Grocery,Honey,1,1100,Wallet,Delivered,4.0
+1055,C103,2026-09-09,South,Clothing,Jeans,1,2200,Cash,Delivered,5.0
+1056,C116,2026-09-09,North,Home,Mug,1,400,Cash,Delivered,2.0
+1057,C131,2026-09-09,North,Clothing,Jacket,1,5500,Wallet,Delivered,5.0
+1058,C129,2026-09-09,West,Grocery,Tea,4,600,Card,Delivered,4.0
+1059,C065,2026-09-09,North,Grocery,Coffee,5,900,Cash,Delivered,
+1060,C084,2026-09-09,South,Grocery,Tea,4,600,Wallet,Delivered,
+1061,C060,2026-09-09,South,Clothing,Sneakers,2,6500,Cash,Delivered,4.0
+1062,C030,2026-09-10,East,Grocery,Honey,7,1100,Wallet,Returned,2.0
+1063,C053,2026-09-10,West,Grocery,Tea,3,600,Cash,Cancelled,
+1064,C103,2026-09-10,South,Electronics,Smartwatch,1,12000,Wallet,Returned,1.0
+1065,C111,2026-09-10,North,Home,Kettle,3,3200,Card,Delivered,5.0
+1066,C054,2026-09-10,South,Electronics,Smartwatch,1,12000,Card,Delivered,5.0
+1067,C132,2026-09-10,South,Clothing,Jacket,1,5500,Cash,Delivered,4.0
+1068,C038,2026-09-10,South,Clothing,T-shirt,1,1200,Card,Delivered,
+1069,C110,2026-09-10,West,Home,Kettle,1,3200,Card,Delivered,5.0
+1070,C110,2026-09-10,West,Electronics,Power Bank,2,4500,Card,Delivered,4.0
+1071,C038,2026-09-10,South,Home,Cushion,1,900,Card,Delivered,
+1072,C053,2026-09-10,West,Grocery,Honey,5,1100,Card,Delivered,4.0
+1073,C053,2026-09-10,West,Home,Cushion,1,900,Wallet,Delivered,4.0
+1074,C053,2026-09-10,West,Home,Mug,1,400,Card,Delivered,3.0
+1075,C007,2026-09-11,South,Grocery,Honey,3,1100,Card,Delivered,4.0
+1076,C056,2026-09-11,West,Grocery,Honey,4,1100,Card,Delivered,4.0
+1077,C114,2026-09-11,West,Electronics,Power Bank,1,4500,Wallet,Delivered,4.0
+1078,C064,2026-09-11,East,Clothing,Sneakers,1,6500,Card,Delivered,5.0
+1079,C036,2026-09-11,South,Grocery,Tea,3,600,Wallet,Delivered,5.0
+1080,C035,2026-09-11,West,Grocery,Tea,7,600,Cash,Delivered,
+1081,C097,2026-09-11,West,Electronics,Earbuds,4,3500,Card,Delivered,5.0
+1082,C008,2026-09-11,West,Home,Lamp,3,2800,Card,Delivered,4.0
+1083,C138,2026-09-12,South,Grocery,Honey,4,1100,Card,Delivered,2.0
+1084,C013,2026-09-12,West,Home,Cushion,1,900,Card,Delivered,4.0
+1085,C016,2026-09-12,South,Clothing,Jacket,1,5500,Wallet,Delivered,
+1086,C028,2026-09-12,West,Home,Cushion,2,900,Card,Delivered,1.0
+1087,C110,,West,Grocery,Honey,3,1100,Card,Delivered,4.0
+1088,C121,2026-09-12,West,Clothing,Sneakers,1,6500,Card,Delivered,5.0
+1089,C025,2026-09-12,West,Grocery,Rice 5kg,3,950,Cash,Delivered,
+1090,C147,2026-09-12,West,Clothing,Jeans,1,2200,Wallet,Delivered,
+1091,C100,2026-09-13,East,Clothing,Socks,2,300,Cash,Delivered,5.0
+1092,C066,,South,Clothing,Socks,3,300,Wallet,Delivered,4.0
+1093,C035,2026-09-13,West,Clothing,Sneakers,1,6500,Card,Delivered,4.0
+1094,C053,2026-09-13,West,Electronics,Headphones,3,3000,Wallet,Delivered,5.0
+1095,C070,2026-09-13,East,Home,Cushion,1,900,Wallet,Returned,2.0
+1096,C099,2026-09-13,South,Home,Lamp,2,2800,Cash,Delivered,5.0
+1097,C121,2026-09-13,West,Clothing,Jacket,1,5500,Wallet,Delivered,4.0
+1098,C108,2026-09-14,South,Electronics,Smartwatch,1,12000,Wallet,Delivered,3.0
+1099,C013,2026-09-14,West,Grocery,Rice 5kg,4,950,Card,Delivered,4.0
+1100,C044,2026-09-14,South,Home,Kettle,1,3200,Cash,Delivered,5.0
+1101,C103,2026-09-14,South,Home,Bedsheet,1,2500,Card,Delivered,4.0
+1102,C046,2026-09-14,North,Grocery,Olive Oil,3,1800,Card,Delivered,5.0
+1103,C009,2026-09-15,North,Grocery,Coffee,2,900,Cash,Delivered,4.0
+1104,C070,2026-09-15,East,Clothing,Jeans,4,2200,Card,Delivered,2.0
+1105,C066,2026-09-15,South,Grocery,Coffee,2,900,Card,Delivered,5.0
+1106,C033,2026-09-15,East,Clothing,Jeans,2,2200,Cash,Delivered,3.0
+1107,C083,2026-09-15,North,Clothing,Socks,1,300,Card,Delivered,5.0
+1108,C144,2026-09-15,West,Clothing,Jeans,3,2200,Card,Delivered,5.0
+1109,C030,2026-09-15,East,Home,Bedsheet,4,2500,Wallet,Delivered,3.0
+1110,C050,2026-09-16,West,Grocery,Olive Oil,2,1800,Card,Delivered,4.0
+1111,C012,2026-09-16,East,Electronics,Smartwatch,1,12000,Wallet,Delivered,4.0
+1112,C112,2026-09-16,West,Home,Kettle,3,3200,Wallet,Delivered,5.0
+1113,C146,2026-09-16,South,Clothing,Sneakers,1,6500,Cash,Delivered,
+1114,C026,2026-09-17,North,Grocery,Rice 5kg,4,950,Cash,Returned,
+1115,C097,2026-09-17,West,Home,Bedsheet,1,2500,Card,Cancelled,
+1116,C113,2026-09-17,South,Grocery,Olive Oil,3,1800,Cash,Delivered,
+1117,C041,2026-09-17,South,Clothing,Jeans,1,2200,Card,Delivered,5.0
+1118,C065,2026-09-17,North,Grocery,Rice 5kg,6,950,Card,Delivered,4.0
+1119,C074,2026-09-18,West,Electronics,Charger,2,1500,Cash,Delivered,5.0
+1120,C127,2026-09-18,East,Clothing,Jacket,1,5500,Cash,Returned,
+1121,C046,2026-09-18,North,Clothing,T-shirt,1,1200,Card,Delivered,4.0
+1122,C118,2026-09-18,East,Electronics,Charger,1,1500,Wallet,Delivered,3.0
+1123,C035,2026-09-18,West,Electronics,Earbuds,1,3500,Cash,Delivered,5.0
+1124,C013,2026-09-18,West,Electronics,Earbuds,2,3500,Cash,Cancelled,
+1125,C018,2026-09-18,East,Home,Kettle,1,3200,Card,Delivered,
+1126,C008,2026-09-18,West,Grocery,Honey,4,1100,Wallet,Delivered,
+1127,C131,2026-09-18,North,Grocery,Tea,6,600,Card,Delivered,4.0
+1128,C034,2026-09-18,South,Electronics,Smartwatch,2,12000,Wallet,Delivered,5.0
+1129,C058,2026-09-18,West,Clothing,Jacket,1,5500,Card,Delivered,3.0
+1130,C086,2026-09-18,South,Electronics,Power Bank,1,4500,Card,Returned,2.0
+1131,C067,2026-09-18,East,Electronics,Charger,2,1500,Card,Delivered,4.0
+1132,C010,2026-09-18,North,Grocery,Rice 5kg,4,950,Cash,Returned,3.0
+1133,C100,2026-09-19,East,Electronics,Earbuds,1,3500,Cash,Delivered,5.0
+1134,C035,2026-09-19,South,Grocery,Olive Oil,2,1800,Card,Delivered,4.0
+1135,C139,2026-09-19,North,Clothing,Jeans,1,2200,Card,Returned,
+1136,C108,2026-09-19,South,Clothing,Jacket,1,5500,Card,Delivered,5.0
+1137,C010,2026-09-19,North,Electronics,Charger,3,1500,Card,Returned,1.0
+1138,C137,2026-09-19,West,Grocery,Coffee,2,900,Card,Delivered,5.0
+1139,C102,2026-09-19,East,Electronics,Smartwatch,1,12000,Wallet,Delivered,5.0
+1140,C132,2026-09-19,South,Home,Lamp,1,2800,Card,Delivered,4.0
+1141,C060,2026-09-20,South,Grocery,Honey,4,1100,Card,Delivered,4.0
+1142,C120,2026-09-20,West,Clothing,Sneakers,2,6500,Card,Delivered,4.0
+1143,C011,2026-09-20,West,Home,Kettle,2,3200,Wallet,Delivered,5.0
+1144,C054,2026-09-20,South,Electronics,Earbuds,1,3500,Card,Returned,2.0
+1145,C067,2026-09-20,East,Clothing,T-shirt,1,1200,Card,Delivered,5.0
+1146,C147,2026-09-20,West,Home,Lamp,2,2800,Wallet,Delivered,4.0
+1147,C075,2026-09-20,South,Clothing,Socks,1,300,Wallet,Cancelled,
+1148,C146,2026-09-21,South,Electronics,Charger,1,1500,Wallet,Delivered,4.0
+1150,C132,2026-09-21,South,Grocery,Tea,1,600,Card,Delivered,3.0
+1151,C111,2026-09-21,West,Home,Lamp,2,2800,Card,Delivered,4.0
+1152,C048,2026-09-22,North,Grocery,Honey,6,1100,Cash,Delivered,5.0
+1153,C067,2026-09-22,South,Electronics,Earbuds,4,3500,Cash,Returned,3.0
+1154,C141,2026-09-22,East,Clothing,Jacket,1,5500,Cash,Delivered,5.0
+1155,C131,2026-09-22,North,Home,Mug,3,400,Card,Returned,
+1156,C013,2026-09-22,West,Home,Lamp,2,2800,Cash,Delivered,5.0
+1157,C137,2026-09-22,West,Clothing,Jeans,2,2200,Card,Delivered,4.0
+1158,C030,2026-09-22,East,Clothing,Jacket,2,5500,Card,Returned,1.0
+1159,C014,2026-09-22,North,Home,Mug,2,400,Wallet,Delivered,
+1160,C083,2026-09-22,North,Grocery,Tea,5,600,Card,Delivered,5.0
+1161,C048,2026-09-23,North,Electronics,Charger,4,1500,Card,Delivered,5.0
+1162,C083,2026-09-23,North,Grocery,Honey,1,1100,Card,Delivered,4.0
+1163,C100,2026-09-23,East,Clothing,Jacket,1,5500,Card,Delivered,4.0
+1164,C129,2026-09-23,West,Grocery,Olive Oil,3,1800,Card,Cancelled,
+1165,C047,2026-09-23,West,Electronics,Charger,1,1500,Wallet,Delivered,
+1166,C075,2026-09-24,South,Clothing,Socks,1,300,Card,Delivered,4.0
+1167,C008,2026-09-24,East,Home,Kettle,1,3200,Card,Returned,1.0
+1168,C028,2026-09-24,West,Clothing,Jeans,2,2200,Cash,Delivered,4.0
+1169,C006,2026-09-24,South,Electronics,Power Bank,1,4500,Card,Returned,2.0
+1170,C019,2026-09-24,East,Grocery,Coffee,2,900,Cash,Delivered,5.0
+1171,C008,2026-09-24,West,Clothing,T-shirt,2,1200,Card,Returned,4.0
+1172,C007,2026-09-25,South,Electronics,Charger,1,1500,Card,Delivered,4.0
+1173,C127,2026-09-26,East,Electronics,Charger,3,1500,Cash,Delivered,5.0
+1174,C041,2026-09-26,South,Grocery,Honey,2,1100,Card,Delivered,4.0
+1176,C064,2026-09-27,East,Home,Mug,2,400,Card,Delivered,
+1177,C131,2026-09-27,West,Grocery,Honey,7,1100,Cash,Returned,1.0
+1178,C004,2026-09-27,South,Home,Lamp,1,2800,Cash,Delivered,5.0
+1179,C031,2026-09-27,South,Clothing,Jeans,1,2200,Wallet,Delivered,4.0
+1180,C090,2026-09-27,East,Electronics,Headphones,1,3000,Card,Delivered,2.0
+1181,C131,2026-09-27,North,Clothing,Jeans,5,2200,Wallet,Delivered,3.0
+1182,C131,2026-09-27,North,Clothing,T-shirt,1,1200,Card,Delivered,4.0
+1183,C110,2026-09-27,West,Electronics,Smartwatch,1,12000,Card,Delivered,4.0
+1184,C064,2026-09-28,East,Grocery,Tea,5,600,Wallet,Delivered,5.0
+1185,C107,2026-09-28,North,Electronics,Smartwatch,1,12000,Wallet,Delivered,
+1186,C019,2026-09-28,South,Home,Bedsheet,1,2500,Cash,Returned,
+1187,C146,2026-09-28,South,Electronics,Power Bank,1,4500,Card,Delivered,5.0
+1188,C070,2026-09-28,East,Grocery,Tea,4,600,Card,Delivered,5.0
+1189,C046,2026-09-28,North,Grocery,Honey,5,1100,Card,Delivered,
+1190,C129,2026-09-28,West,Electronics,Charger,2,1500,Wallet,Delivered,5.0
+1191,C007,2026-09-29,North,Home,Cushion,2,900,Card,Delivered,4.0
+1192,C028,2026-09-29,West,Home,Mug,1,400,Wallet,Delivered,4.0
+1193,C110,2026-09-29,West,Electronics,Power Bank,1,4500,Cash,Delivered,4.0
+1194,C111,2026-09-29,West,Clothing,Sneakers,1,6500,Wallet,Delivered,
+1195,C060,2026-09-29,South,Home,Bedsheet,2,2500,Card,Cancelled,
+1196,C067,2026-09-29,East,Grocery,Coffee,2,900,Wallet,Delivered,3.0
+1197,C145,2026-09-29,South,Electronics,Charger,2,1500,Wallet,Delivered,5.0
+1198,C097,2026-09-29,West,Clothing,T-shirt,1,1200,Cash,Delivered,4.0
+1199,C025,2026-09-29,West,Electronics,Earbuds,1,3500,Wallet,Cancelled,2.0
+1200,C030,2026-09-29,East,Home,Mug,4,400,Card,Delivered,4.0
+1201,C013,2026-09-30,West,Clothing,Sneakers,2,6500,Card,Delivered,4.0
+1202,C053,2026-09-30,West,Grocery,Rice 5kg,3,950,Cash,Cancelled,
+1203,C019,2026-09-30,East,Home,Mug,3,400,Card,Delivered,5.0
+1204,C001,2026-09-30,South,Electronics,Headphones,1,3000,Card,Delivered,4.0
+1205,C036,2026-09-30,South,Home,Mug,4,400,Cash,Delivered,2.0
+1206,C100,2026-09-30,East,Grocery,Honey,4,1100,Card,Delivered,4.0
+1207,C112,2026-09-30,West,Clothing,Jacket,1,5500,Wallet,Returned,
+1208,C031,2026-09-30,South,Electronics,Earbuds,2,3500,Card,Delivered,4.0
+1209,C035,2026-09-30,West,Clothing,Socks,2,300,Wallet,Delivered,5.0
+1210,C088,2026-09-30,West,Clothing,Jacket,2,5500,Card,Delivered,4.0
+1211,C070,2026-10-01,East,Clothing,Sneakers,1,6500,Card,Returned,
+1212,C034,2026-10-01,South,Electronics,Charger,4,1500,Wallet,Delivered,4.0
+1213,C089,2026-10-01,North,Electronics,Power Bank,1,4500,Card,Delivered,
+1214,C058,2026-10-01,West,Home,Mug,1,400,Card,Delivered,
+1215,C053,2026-10-01,West,Clothing,Sneakers,1,6500,Wallet,Returned,2.0
+1216,C081,2026-10-01,West,Electronics,Charger,3,1500,Wallet,Delivered,3.0
+1217,C074,2026-10-01,West,Electronics,Phone,2,85000,Wallet,Delivered,
+1218,C034,2026-10-02,South,Grocery,Rice 5kg,6,950,Wallet,Delivered,5.0
+1219,C003,2026-10-02,South,Clothing,T-shirt,2,1200,Card,Delivered,
+1220,C071,2026-10-02,South,Grocery,Olive Oil,3,1800,Card,Delivered,4.0
+1221,C108,2026-10-02,South,Electronics,Charger,2,1500,Cash,Delivered,5.0
+1222,C030,2026-10-03,East,Home,Lamp,3,2800,Cash,Returned,2.0
+1223,C113,2026-10-03,South,Grocery,Rice 5kg,6,950,Cash,Cancelled,
+1224,C113,2026-10-03,South,Clothing,Sneakers,2,6500,Cash,Delivered,4.0
+1225,C121,2026-10-03,West,Clothing,Socks,2,300,Card,Delivered,5.0
+1226,C047,2026-10-03,West,Electronics,Power Bank,1,4500,Cash,Delivered,4.0
+1227,C116,2026-10-03,North,Clothing,T-shirt,2,1200,Wallet,Delivered,3.0
+1228,C070,2026-10-04,East,Grocery,Coffee,2,900,Cash,Delivered,3.0
+1229,C013,2026-10-04,West,Home,Mug,3,400,Card,Delivered,
+1230,C113,2026-10-04,South,Clothing,Socks,3,300,Card,Delivered,5.0
+1231,C106,2026-10-04,West,Clothing,Socks,3,300,Card,Delivered,
+1232,C040,2026-10-04,South,Electronics,Power Bank,1,4500,Card,Delivered,
+1233,C111,2026-10-04,West,Home,Mug,2,400,Card,Delivered,4.0
+1234,C038,2026-10-05,South,Clothing,T-shirt,3,1200,Cash,Delivered,4.0
+1235,C029,2026-10-05,East,Grocery,Olive Oil,3,1800,Card,Delivered,4.0
+1236,C125,2026-10-05,West,Home,Cushion,1,900,Cash,Delivered,
+1237,C053,2026-10-05,West,Clothing,Jacket,2,5500,Cash,Delivered,3.0
+1238,C010,2026-10-05,North,Electronics,Phone,1,85000,Wallet,Delivered,4.0
+1239,C026,2026-10-06,North,Electronics,Smartwatch,1,12000,Wallet,Returned,
+1240,C075,2026-10-06,South,Grocery,Tea,1,600,Card,Delivered,2.0
+1241,C141,2026-10-06,East,Electronics,Phone,1,85000,Card,Delivered,
+1242,C035,2026-10-06,West,Clothing,Jeans,1,2200,Card,Delivered,5.0
+1243,C070,2026-10-07,East,Grocery,Rice 5kg,4,950,Cash,Cancelled,
+1244,C110,2026-10-07,West,Grocery,Rice 5kg,6,950,Cash,Delivered,5.0
+1245,C088,2026-10-07,West,Grocery,Olive Oil,2,1800,Cash,Delivered,5.0
+1246,C029,2026-10-07,East,Electronics,Charger,1,1500,Card,Delivered,
+1247,C075,2026-10-07,South,Electronics,Headphones,2,3000,Card,Delivered,
+1248,C110,2026-10-07,West,Home,Lamp,2,2800,Card,Delivered,4.0
+1249,C117,2026-10-08,South,Home,Kettle,1,3200,Wallet,Delivered,5.0
+1250,C084,2026-10-08,South,Grocery,Coffee,2,900,Card,Delivered,
+1251,C010,2026-10-08,North,Clothing,Socks,4,300,Cash,Delivered,3.0
+1252,C090,2026-10-08,East,Electronics,Headphones,1,3000,Card,Delivered,3.0
+1253,C138,2026-10-09,South,Clothing,Sneakers,2,6500,Card,Delivered,
+1254,C067,2026-10-09,East,Electronics,Phone,2,85000,Cash,Delivered,4.0
+1255,C075,2026-10-09,South,Clothing,T-shirt,1,1200,Card,Delivered,3.0
+1256,C054,2026-10-09,South,Electronics,Headphones,1,3000,Card,Delivered,4.0
+1257,C089,2026-10-09,North,Home,Bedsheet,1,2500,Cash,Delivered,5.0
+1258,C131,2026-10-09,North,Home,Mug,2,400,Wallet,Returned,3.0
+1259,C028,2026-10-09,West,Electronics,Headphones,2,3000,Cash,Delivered,5.0
+1260,C141,2026-10-09,East,Electronics,Earbuds,4,3500,Wallet,Delivered,5.0
+1261,C034,2026-10-09,South,Electronics,Earbuds,3,3500,Card,Returned,3.0
+1262,C119,2026-10-09,West,Grocery,Olive Oil,3,1800,Wallet,Cancelled,
+1263,C107,2026-10-10,West,Grocery,Olive Oil,2,1800,Wallet,Delivered,4.0
+1264,C092,2026-10-10,South,Home,Mug,4,400,Cash,Delivered,5.0
+1265,C144,2026-10-10,West,Home,Kettle,2,3200,Card,Delivered,3.0
+1266,C100,2026-10-10,East,Clothing,Socks,2,300,Cash,Delivered,4.0
+1267,C135,2026-10-10,North,Clothing,T-shirt,2,1200,Cash,Returned,2.0
+1268,C007,2026-10-10,South,Grocery,Tea,4,600,Cash,Delivered,4.0
+1269,C008,2026-10-11,West,Electronics,Headphones,3,3000,Card,Delivered,
+1270,C089,2026-10-11,North,Home,Mug,3,400,Wallet,Delivered,4.0
+1271,C038,2026-10-11,South,Electronics,Phone,2,85000,Card,Delivered,5.0
+1272,C080,2026-10-11,South,Electronics,Earbuds,1,3500,Wallet,Delivered,4.0
+1273,C008,2026-10-11,West,Home,Lamp,2,2800,Card,Delivered,5.0
+1274,C007,2026-10-12,South,Grocery,Coffee,2,900,Cash,Delivered,4.0
+1275,C074,2026-10-12,West,Home,Lamp,3,2800,Cash,Delivered,4.0
+1276,C141,2026-10-12,East,Clothing,Jeans,3,2200,Card,Returned,3.0
+1277,C144,2026-10-12,West,Clothing,T-shirt,2,1200,Cash,Delivered,
+1278,C019,2026-10-12,East,Home,Bedsheet,2,2500,Wallet,Delivered,5.0
+1279,C041,2026-10-12,South,Home,Cushion,2,900,Card,Delivered,4.0
+1280,C038,2026-10-12,South,Clothing,T-shirt,2,1200,Wallet,Delivered,5.0
+1281,C010,2026-10-12,North,Electronics,Headphones,3,3000,Cash,Cancelled,
+1282,C137,2026-10-12,West,Electronics,Earbuds,2,3500,Wallet,Returned,2.0
+1283,C015,2026-10-12,North,Electronics,Earbuds,1,3500,Cash,Delivered,5.0
+1284,C121,2026-10-12,West,Home,Kettle,1,3200,Card,Delivered,4.0
+1285,C053,2026-10-13,West,Grocery,Rice 5kg,4,950,Card,Delivered,5.0
+1286,C008,2026-10-13,West,Electronics,Smartwatch,1,12000,Wallet,Delivered,
+1287,C038,2026-10-13,South,Clothing,Jacket,2,5500,Card,Delivered,5.0
+1288,C058,2026-10-13,West,Grocery,Olive Oil,3,1800,Cash,Delivered,4.0
+1289,C077,2026-10-13,North,Home,Lamp,3,2800,Cash,Delivered,3.0
+1290,C019,2026-10-14,East,Grocery,Honey,1,1100,Card,Delivered,4.0
+1291,C013,2026-10-14,West,Clothing,Socks,1,300,Wallet,Delivered,5.0
+1292,C074,2026-10-14,East,Home,Bedsheet,2,2500,Wallet,Delivered,4.0
+1293,C094,2026-10-14,East,Clothing,Jacket,2,5500,Card,Delivered,4.0
+1294,C013,2026-10-14,West,Home,Kettle,2,3200,Card,Delivered,4.0
+1295,C037,2026-10-14,West,Clothing,Jeans,2,2200,Cash,Returned,2.0
+1296,C070,2026-10-15,East,Home,Bedsheet,1,2500,Card,Delivered,3.0
+1297,C035,2026-10-15,West,Grocery,Tea,4,600,Wallet,Delivered,
+1298,C083,2026-10-15,North,Home,Mug,3,400,Card,Delivered,4.0
+1299,C127,2026-10-15,South,Grocery,Olive Oil,3,1800,Wallet,Delivered,4.0
+1301,C125,2026-10-15,West,Grocery,Tea,3,600,Card,Delivered,1.0
+1302,C060,2026-10-16,South,Grocery,Honey,5,1100,Cash,Cancelled,
+1303,C030,2026-10-16,East,Clothing,Socks,1,300,Wallet,Delivered,4.0
+1304,C119,2026-10-16,West,Clothing,Socks,2,300,Wallet,Delivered,5.0
+1305,C042,2026-10-16,North,Electronics,Earbuds,1,3500,Cash,Delivered,
+1306,C051,2026-10-16,West,Grocery,Tea,4,600,Card,Delivered,4.0
+1307,C099,2026-10-17,South,Clothing,T-shirt,3,1200,Card,Delivered,
+1308,C106,2026-10-17,West,Home,Lamp,1,2800,Card,Delivered,4.0
+1309,C125,2026-10-17,East,Clothing,T-shirt,1,1200,Cash,Delivered,4.0
+1310,C113,2026-10-18,South,Clothing,Jeans,1,2200,Card,Delivered,
+1311,C028,2026-10-18,West,Grocery,Honey,6,1100,Cash,Returned,5.0
+1312,C083,2026-10-18,North,Clothing,Jeans,1,2200,Wallet,Delivered,4.0
+1313,C102,2026-10-18,East,Clothing,Sneakers,1,6500,Card,Delivered,4.0
+1314,C112,2026-10-19,West,Grocery,Honey,2,1100,Cash,Returned,4.0
+1316,C030,2026-10-19,East,Grocery,Olive Oil,6,1800,Card,Delivered,5.0
+1317,C082,2026-10-19,South,Grocery,Coffee,2,900,Cash,Delivered,5.0
+1318,C998,2026-10-19,South,Clothing,T-shirt,1,1200,Card,Delivered,5.0
+1319,C016,2026-10-20,South,Clothing,T-shirt,1,1200,Card,Delivered,4.0
+1320,C026,2026-10-20,North,Grocery,Honey,6,1100,Cash,Delivered,4.0
+1321,C101,2026-10-20,West,Home,Lamp,2,2800,Wallet,Delivered,5.0
+1322,C059,2026-10-20,North,Grocery,Tea,1,600,Card,Delivered,5.0
+1323,C106,2026-10-20,West,Electronics,Charger,1,1500,Wallet,Delivered,4.0
+1324,C118,2026-10-20,East,Home,Mug,4,400,Wallet,Delivered,5.0
+1325,C090,2026-10-21,East,Grocery,Rice 5kg,1,950,Wallet,Delivered,4.0
+1326,C108,2026-10-21,South,Grocery,Tea,6,600,Card,Returned,4.0
+1327,C030,2026-10-21,East,Clothing,T-shirt,2,1200,Cash,Delivered,3.0
+1328,C150,2026-10-21,North,Home,Mug,1,400,Cash,Delivered,3.0
+1329,C134,2026-10-21,East,Home,Kettle,3,3200,Card,Returned,4.0
+1330,C042,2026-10-22,North,Grocery,Tea,5,600,Wallet,Delivered,4.0
+1331,C128,2026-10-22,East,Electronics,Charger,1,1500,Wallet,Delivered,4.0
+1332,C090,2026-10-22,East,Home,Bedsheet,2,2500,Card,Delivered,
+1333,C110,2026-10-22,West,Electronics,Power Bank,1,4500,Cash,Delivered,4.0
+1334,C137,2026-10-22,West,Home,Cushion,3,900,Cash,Delivered,3.0
+1335,C006,2026-10-23,South,Grocery,Coffee,3,900,Card,Delivered,5.0
+1336,C144,2026-10-23,West,Grocery,Coffee,4,900,Cash,Delivered,3.0
+1337,C082,2026-10-24,South,Grocery,Olive Oil,3,1800,Card,Delivered,4.0
+1338,C100,2026-10-24,East,Clothing,T-shirt,1,1200,Card,Delivered,
+1339,C030,2026-10-24,East,Electronics,Charger,2,1500,Wallet,Delivered,5.0
+1340,C082,2026-10-24,South,Clothing,Socks,2,300,Card,Delivered,3.0
+1342,C088,2026-10-25,West,Grocery,Olive Oil,3,1800,Card,Delivered,4.0
+1343,C070,2026-10-25,East,Electronics,Charger,2,1500,Card,Delivered,3.0
+1344,C035,2026-10-25,West,Grocery,Coffee,4,900,Wallet,Delivered,
+1345,C129,2026-10-25,West,Grocery,Honey,3,1100,Wallet,Delivered,
+1346,C067,2026-10-25,East,Electronics,Charger,3,1500,Card,Delivered,4.0
+1347,C101,2026-10-26,West,Home,Bedsheet,2,2500,Cash,Delivered,2.0
+1348,C110,2026-10-26,West,Electronics,Power Bank,1,4500,Card,Delivered,3.0
+1349,C055,2026-10-26,West,Grocery,Tea,3,600,Card,Cancelled,
+1350,C082,2026-10-26,South,Clothing,Jacket,3,5500,Wallet,Delivered,5.0
+1351,C067,2026-10-26,East,Electronics,Charger,3,1500,Card,Delivered,3.0
+1352,C090,2026-10-26,East,Electronics,Charger,1,1500,Wallet,Delivered,
+1353,C118,2026-10-26,East,Grocery,Coffee,1,900,Card,Delivered,5.0
+1354,C096,2026-10-26,East,Electronics,Smartwatch,2,12000,Wallet,Delivered,4.0
+1355,C018,2026-10-27,East,Grocery,Olive Oil,3,1800,Cash,Delivered,4.0
+1356,C053,2026-10-27,West,Grocery,Honey,5,1100,Card,Delivered,
+1357,C021,2026-10-27,East,Clothing,Socks,1,300,Card,Delivered,5.0
+1358,C058,2026-10-27,West,Clothing,Socks,1,300,Wallet,Delivered,4.0
+1359,C070,2026-10-27,East,Electronics,Power Bank,2,4500,Card,Delivered,4.0
+1360,C035,2026-10-27,West,Clothing,Socks,1,300,Card,Delivered,5.0
+1361,C010,,North,Grocery,Coffee,1,900,Card,Returned,2.0
+1362,C053,2026-10-27,West,Electronics,Phone,1,85000,Card,Delivered,5.0
+1364,C107,2026-10-28,North,Electronics,Power Bank,1,4500,Cash,Delivered,3.0
+1365,C019,2026-10-29,East,Grocery,Rice 5kg,5,950,Card,Returned,2.0
+1366,C048,2026-10-29,North,Home,Lamp,4,2800,Card,Delivered,5.0
+1367,C054,2026-10-29,East,Electronics,Earbuds,1,3500,Cash,Delivered,5.0
+1368,C114,2026-10-29,West,Grocery,Coffee,3,900,Card,Delivered,5.0
+1370,C034,2026-10-29,South,Clothing,Jeans,3,2200,Card,Delivered,3.0
+1371,C070,2026-10-29,East,Electronics,Phone,1,85000,Wallet,Delivered,5.0
+1372,C053,2026-10-29,West,Clothing,Jeans,1,2200,Wallet,Delivered,5.0
+1373,C027,2026-10-29,East,Grocery,Coffee,6,900,Card,Delivered,4.0
+1375,C038,2026-10-30,South,Electronics,Power Bank,1,4500,Card,Delivered,
+1376,C008,2026-10-30,West,Clothing,Jeans,1,2200,Wallet,Returned,2.0
+1377,C054,2026-10-30,South,Home,Bedsheet,1,2500,Wallet,Delivered,
+1378,C134,2026-10-30,West,Electronics,Smartwatch,2,12000,Wallet,Cancelled,
+1379,C131,2026-10-30,North,Grocery,Tea,3,600,Card,Delivered,4.0
+1380,C082,2026-10-30,South,Grocery,Olive Oil,5,1800,Cash,Delivered,
+1381,C118,2026-10-30,East,Grocery,Honey,6,1100,Card,Delivered,4.0
+1382,C113,2026-10-31,South,Home,Mug,2,400,Card,Delivered,5.0
+1383,C145,2026-10-31,South,Electronics,Smartwatch,1,12000,Card,Delivered,2.0
+1384,C053,2026-10-31,West,Home,Lamp,2,2800,Cash,Delivered,2.0
+1385,C110,2026-10-31,West,Home,Mug,1,400,Card,Delivered,5.0
+1386,C141,2026-10-31,East,Electronics,Charger,1,1500,Wallet,Delivered,4.0
+1387,C035,2026-10-31,North,Electronics,Headphones,2,3000,Card,Cancelled,
+1388,C138,2026-10-31,South,Grocery,Tea,2,600,Card,Delivered,
+1389,C034,2026-10-31,South,Grocery,Rice 5kg,2,950,Wallet,Delivered,4.0
+1390,C124,2026-10-31,East,Clothing,Jacket,1,5500,Card,Returned,1.0
+1391,C018,2026-11-01,South,Grocery,Honey,6,1100,Card,Delivered,4.0
+1392,C069,2026-11-01,East,Grocery,Coffee,3,900,Wallet,Delivered,5.0
+1393,C044,2026-11-01,South,Clothing,Jacket,1,5500,Card,Delivered,4.0
+1394,C044,2026-11-01,South,Clothing,Socks,2,300,Cash,Delivered,5.0
+1395,C058,2026-11-01,West,Grocery,Olive Oil,4,1800,Card,Delivered,
+1396,C074,2026-11-01,South,Grocery,Tea,4,600,Cash,Cancelled,
+1397,C138,2026-11-01,South,Home,Lamp,2,2800,Card,Delivered,4.0
+1398,C083,2026-11-01,North,Electronics,Power Bank,1,4500,Card,Delivered,5.0
+1399,C108,2026-11-01,South,Grocery,Tea,4,600,Cash,Cancelled,
+1400,C106,2026-11-01,West,Grocery,Coffee,5,900,Card,Delivered,4.0
+1401,C048,2026-11-02,North,Grocery,Rice 5kg,6,950,Card,Delivered,5.0
+1402,C061,2026-11-02,North,Clothing,Jeans,1,2200,Wallet,Cancelled,
+1404,C108,2026-11-02,South,Grocery,Rice 5kg,5,950,Card,Delivered,4.0
+1405,C033,2026-11-02,East,Home,Kettle,1,3200,Card,Delivered,5.0
+1406,C008,2026-11-02,West,Clothing,Socks,2,300,Card,Delivered,5.0
+1407,C014,2026-11-02,East,Electronics,Smartwatch,1,12000,Cash,Delivered,5.0
+1408,C002,2026-11-03,North,Clothing,Socks,2,300,Card,Delivered,3.0
+1409,C042,2026-11-03,North,Clothing,T-shirt,1,1200,Card,Delivered,3.0
+1410,C074,2026-11-03,West,Electronics,Power Bank,1,4500,Wallet,Delivered,2.0
+1411,C040,2026-11-03,South,Home,Kettle,3,3200,Card,Returned,2.0
+1412,C107,2026-11-03,North,Clothing,Socks,1,300,Wallet,Delivered,
+1413,C048,2026-11-03,North,Grocery,Rice 5kg,3,950,Cash,Delivered,
+1414,C066,2026-11-03,West,Electronics,Earbuds,1,3500,Cash,Delivered,4.0
+1415,C053,2026-11-03,West,Home,Bedsheet,2,2500,Card,Delivered,4.0
+1416,C058,2026-11-03,West,Home,Bedsheet,2,2500,Card,Delivered,4.0
+1417,C030,2026-11-03,East,Home,Kettle,3,3200,Card,Delivered,1.0
+1418,C008,2026-11-03,West,Clothing,T-shirt,2,1200,Cash,Delivered,3.0
+1419,C039,2026-11-03,East,Clothing,Socks,3,300,Card,Delivered,4.0
+1420,C046,2026-11-04,North,Clothing,Jacket,1,5500,Card,Delivered,2.0
+1421,C053,2026-11-04,West,Clothing,Sneakers,2,6500,Card,Delivered,4.0
+1422,C040,2026-11-04,South,Home,Cushion,1,900,Card,Delivered,3.0
+1423,C035,2026-11-04,West,Grocery,Coffee,5,900,Cash,Delivered,5.0
+1424,C085,2026-11-04,West,Grocery,Coffee,4,900,Card,Delivered,5.0
+1425,C141,2026-11-05,East,Grocery,Rice 5kg,6,950,Wallet,Delivered,3.0
+1426,C074,2026-11-05,South,Clothing,Jacket,1,5500,Cash,Delivered,4.0
+1427,C013,2026-11-05,West,Clothing,Jacket,1,5500,Card,Returned,
+1428,C141,2026-11-05,East,Grocery,Honey,5,1100,Cash,Delivered,5.0
+1429,C088,2026-11-06,West,Clothing,Socks,4,300,Cash,Delivered,
+1430,C033,2026-11-06,East,Home,Bedsheet,1,2500,Card,Delivered,5.0
+1431,C038,2026-11-06,South,Electronics,Charger,1,1500,Cash,Delivered,5.0
+1432,C067,2026-11-06,East,Home,Bedsheet,2,2500,Card,Delivered,
+1433,C135,2026-11-07,North,Clothing,Jacket,1,5500,Card,Delivered,5.0
+1434,C019,2026-11-07,East,Home,Kettle,2,3200,Cash,Delivered,
+1435,C033,2026-11-07,East,Home,Kettle,4,3200,Card,Delivered,4.0
+1436,C065,2026-11-07,North,Grocery,Coffee,1,900,Card,Delivered,4.0
+1437,C081,2026-11-07,East,Clothing,Socks,1,300,Cash,Delivered,
+1438,C080,2026-11-07,South,Electronics,Smartwatch,2,12000,Card,Delivered,2.0
+1439,C027,2026-11-08,East,Grocery,Olive Oil,2,1800,Wallet,Delivered,
+1440,C093,2026-11-08,South,Clothing,Sneakers,1,6500,Wallet,Delivered,4.0
+1441,C137,2026-11-08,West,Grocery,Honey,3,1100,Wallet,Delivered,
+1442,C137,2026-11-08,West,Clothing,Jacket,1,5500,Card,Delivered,5.0
+1443,C997,2026-11-08,West,Grocery,Tea,5,600,Cash,Delivered,4.0
+1444,C048,2026-11-08,North,Grocery,Rice 5kg,2,950,Cash,Returned,2.0
+1445,C083,2026-11-08,North,Home,Lamp,3,2800,Cash,Delivered,5.0
+1446,C107,2026-11-08,North,Clothing,Socks,3,300,Cash,Delivered,5.0
+1447,C010,2026-11-08,North,Clothing,Jacket,1,5500,Card,Delivered,4.0
+1448,C113,2026-11-09,South,Clothing,Jeans,3,2200,Wallet,Delivered,5.0
+1449,C139,2026-11-09,North,Home,Kettle,3,3200,Card,Delivered,5.0
+1450,C053,2026-11-09,West,Grocery,Rice 5kg,3,950,Card,Delivered,3.0
+1451,C118,2026-11-09,East,Home,Kettle,1,3200,Wallet,Delivered,5.0
+1452,C102,2026-11-09,West,Home,Cushion,2,900,Card,Delivered,5.0
+1453,C016,2026-11-10,South,Electronics,Power Bank,1,4500,Card,Delivered,
+1454,C120,2026-11-10,West,Electronics,Headphones,2,3000,Card,Delivered,4.0
+1455,C059,2026-11-10,North,Home,Cushion,1,900,Wallet,Delivered,4.0
+1456,C035,2026-11-10,South,Clothing,T-shirt,1,1200,Card,Delivered,1.0
+1457,C123,2026-11-10,North,Electronics,Charger,2,1500,Cash,Delivered,5.0
+1458,C111,2026-11-10,West,Home,Lamp,2,2800,Card,Delivered,5.0
+1459,C013,2026-11-11,West,Electronics,Power Bank,1,4500,Cash,Delivered,5.0
+1460,C056,2026-11-11,West,Grocery,Olive Oil,1,1800,Card,Delivered,4.0
+1461,C059,2026-11-11,North,Home,Cushion,4,900,Wallet,Delivered,4.0
+1462,C044,2026-11-11,South,Grocery,Honey,5,1100,Card,Delivered,
+1463,C124,2026-11-11,West,Grocery,Coffee,2,900,Card,Delivered,5.0
+1464,C096,2026-11-11,East,Grocery,Olive Oil,3,1800,Cash,Delivered,5.0
+1465,C111,2026-11-11,West,Grocery,Olive Oil,2,1800,Card,Delivered,4.0
+1466,C066,2026-11-11,South,Electronics,Charger,2,1500,Cash,Delivered,5.0
+1467,C016,2026-11-11,South,Grocery,Coffee,4,900,Card,Delivered,
+1468,C107,2026-11-11,North,Clothing,Jacket,1,5500,Wallet,Delivered,5.0
+1469,C001,2026-11-11,South,Home,Lamp,1,2800,Card,Delivered,5.0
+1470,C138,2026-11-12,North,Clothing,T-shirt,2,1200,Wallet,Delivered,3.0
+1471,C094,2026-11-12,West,Grocery,Coffee,1,900,Card,Delivered,5.0
+1472,C134,2026-11-12,West,Electronics,Earbuds,1,3500,Card,Delivered,4.0
+1473,C092,2026-11-12,South,Home,Kettle,1,3200,Wallet,Delivered,5.0
+1474,C029,2026-11-12,East,Grocery,Rice 5kg,3,950,Wallet,Delivered,4.0
+1475,C007,2026-11-12,South,Grocery,Rice 5kg,1,950,Wallet,Delivered,5.0
+1476,C144,2026-11-12,West,Grocery,Honey,2,1100,Wallet,Delivered,4.0
+1477,C074,2026-11-12,West,Home,Kettle,4,3200,Cash,Delivered,4.0
+1478,C090,2026-11-12,East,Grocery,Tea,6,600,Card,Delivered,4.0
+1479,C141,2026-11-12,East,Grocery,Coffee,4,900,Wallet,Delivered,4.0
+1480,C089,2026-11-12,North,Electronics,Smartwatch,1,12000,Wallet,Delivered,
+1481,C048,2026-11-12,North,Home,Bedsheet,1,2500,Wallet,Delivered,4.0
+1482,C067,2026-11-12,East,Grocery,Olive Oil,4,1800,Wallet,Delivered,4.0
+1483,C006,2026-11-13,South,Clothing,Sneakers,1,6500,Wallet,Delivered,5.0
+1484,C101,2026-11-13,West,Clothing,Jeans,1,2200,Card,Delivered,4.0
+1485,C129,2026-11-13,West,Clothing,Jeans,3,2200,Cash,Delivered,4.0
+1486,C109,2026-11-13,South,Clothing,Jeans,1,2200,Cash,Returned,3.0
+1487,C135,2026-11-13,North,Grocery,Rice 5kg,1,950,Wallet,Cancelled,
+1488,C131,2026-11-13,North,Clothing,T-shirt,1,1200,Cash,Delivered,4.0
+1489,C137,2026-11-13,West,Grocery,Rice 5kg,7,950,Cash,Returned,1.0
+1490,C099,2026-11-13,South,Grocery,Tea,3,600,Wallet,Delivered,4.0
+1491,C065,2026-11-13,North,Home,Mug,3,400,Card,Delivered,2.0
+1492,C030,2026-11-13,East,Home,Bedsheet,3,2500,Wallet,Delivered,5.0
+1493,C100,2026-11-14,East,Electronics,Earbuds,3,3500,Card,Delivered,4.0
+1494,C082,2026-11-14,South,Home,Kettle,3,3200,Wallet,Returned,3.0
+1495,C015,2026-11-14,North,Home,Cushion,1,900,Cash,Delivered,4.0
+1496,C087,2026-11-14,East,Home,Mug,3,400,Wallet,Delivered,4.0
+1497,C047,2026-11-14,West,Electronics,Headphones,2,3000,Card,Delivered,5.0
+1498,C082,2026-11-14,North,Grocery,Olive Oil,3,1800,Card,Delivered,1.0
+1499,C074,2026-11-14,West,Clothing,Sneakers,2,6500,Cash,Delivered,4.0
+1500,C094,2026-11-14,East,Electronics,Power Bank,1,4500,Card,Delivered,4.0
+1501,C132,2026-11-15,South,Clothing,Jeans,2,2200,Wallet,Delivered,4.0
+1502,C103,2026-11-15,South,Clothing,T-shirt,2,1200,Card,Delivered,4.0
+1503,C058,2026-11-15,West,Grocery,Coffee,2,900,Cash,Delivered,5.0
+1504,C004,2026-11-15,South,Electronics,Charger,2,1500,Card,Delivered,4.0
+1505,C070,2026-11-15,East,Clothing,Socks,2,300,Cash,Delivered,3.0
+1506,C036,2026-11-15,South,Clothing,Socks,4,300,Wallet,Delivered,5.0
+1507,C101,2026-11-15,West,Home,Lamp,2,2800,Card,Delivered,5.0
+1508,C013,2026-11-15,West,Electronics,Power Bank,2,4500,Card,Delivered,
+1510,C110,2026-11-16,West,Grocery,Coffee,2,900,Card,Delivered,5.0
+1511,C013,2026-11-16,West,Clothing,Sneakers,1,6500,Wallet,Delivered,3.0
+1512,C038,2026-11-16,South,Grocery,Rice 5kg,2,950,Card,Delivered,5.0
+1513,C090,2026-11-16,East,Home,Mug,1,400,Card,Delivered,3.0
+1514,C035,2026-11-16,West,Electronics,Earbuds,2,3500,Wallet,Delivered,4.0
+1515,C030,2026-11-16,East,Home,Mug,1,400,Cash,Delivered,2.0
+1516,C032,2026-11-16,South,Electronics,Headphones,1,3000,Card,Delivered,
+1517,C070,2026-11-16,East,Grocery,Honey,2,1100,Wallet,Delivered,5.0
+1518,C007,2026-11-16,South,Home,Mug,3,400,Cash,Delivered,
+1519,C074,2026-11-16,West,Clothing,Jeans,3,2200,Cash,Delivered,4.0
+1521,C035,2026-11-16,West,Electronics,Headphones,1,3000,Wallet,Delivered,
+1522,C013,2026-11-16,West,Electronics,Headphones,3,3000,Wallet,Delivered,5.0
+1523,C102,2026-11-17,East,Electronics,Charger,1,1500,Wallet,Returned,5.0
+1524,C013,2026-11-17,West,Electronics,Charger,3,1500,Card,Delivered,4.0
+1525,C070,2026-11-17,East,Home,Mug,2,400,Card,Delivered,
+1526,C034,2026-11-17,South,Clothing,Jeans,4,2200,Wallet,Delivered,5.0
+1527,C030,2026-11-17,East,Electronics,Phone,1,85000,Wallet,Cancelled,
+1528,C030,2026-11-17,South,Grocery,Tea,2,600,Card,Returned,2.0
+1529,C134,2026-11-17,West,Home,Kettle,2,3200,Card,Delivered,3.0
+1530,C141,2026-11-17,East,Home,Cushion,1,900,Cash,Delivered,4.0
+1531,C074,2026-11-17,West,Grocery,Rice 5kg,2,950,Cash,Delivered,5.0
+1532,C125,2026-11-18,West,Clothing,Socks,1,300,Card,Delivered,5.0
+1533,C107,2026-11-18,North,Home,Lamp,1,2800,Cash,Delivered,4.0
+1534,C046,2026-11-18,East,Home,Mug,1,400,Card,Delivered,5.0
+1535,C137,2026-11-18,West,Electronics,Charger,2,1500,Wallet,Delivered,
+1536,C026,2026-11-18,North,Grocery,Rice 5kg,6,950,Cash,Delivered,4.0
+1537,C074,2026-11-18,West,Grocery,Rice 5kg,4,950,Wallet,Delivered,
+1538,C090,2026-11-19,East,Clothing,Sneakers,1,6500,Wallet,Returned,2.0
+1539,C145,2026-11-19,South,Home,Cushion,2,900,Card,Delivered,5.0
+1540,C046,2026-11-19,North,Electronics,Power Bank,1,4500,Card,Delivered,
+1541,C040,2026-11-19,South,Grocery,Rice 5kg,3,950,Card,Delivered,4.0
+1542,C038,2026-11-19,South,Clothing,Jacket,2,5500,Wallet,Delivered,5.0
+1543,C034,2026-11-19,South,Home,Lamp,2,2800,Wallet,Delivered,4.0
+1544,C120,2026-11-19,West,Home,Bedsheet,1,2500,Cash,Delivered,4.0
+1545,C013,2026-11-20,West,Grocery,Olive Oil,3,1800,Cash,Delivered,2.0
+1546,C125,2026-11-20,West,Electronics,Charger,4,1500,Wallet,Delivered,
+1547,C013,2026-11-20,West,Home,Lamp,3,2800,Card,Delivered,4.0
+1548,C088,2026-11-20,West,Clothing,T-shirt,1,1200,Card,Delivered,5.0
+1549,C034,2026-11-20,West,Home,Mug,2,400,Wallet,Delivered,4.0
+1550,C046,2026-11-20,North,Home,Kettle,1,3200,Wallet,Delivered,4.0
+1551,C107,2026-11-21,North,Electronics,Headphones,2,3000,Wallet,Delivered,3.0
+1552,C097,2026-11-21,East,Home,Bedsheet,1,2500,Card,Delivered,5.0
+1553,C003,2026-11-21,South,Clothing,Sneakers,1,6500,Cash,Returned,1.0
+1554,C007,2026-11-21,South,Electronics,Charger,1,1500,Cash,Delivered,4.0
+1555,C053,2026-11-21,West,Clothing,Jacket,2,5500,Wallet,Delivered,5.0
+1556,C008,2026-11-21,West,Home,Mug,1,400,Cash,Delivered,5.0
+1557,C041,2026-11-21,South,Grocery,Rice 5kg,3,950,Card,Returned,1.0
+1558,C026,2026-11-21,East,Electronics,Headphones,3,3000,Card,Delivered,4.0
+1559,C013,2026-11-21,West,Clothing,T-shirt,1,1200,Card,Delivered,5.0
+1560,C101,2026-11-21,West,Clothing,Jacket,1,5500,Card,Returned,
+1561,C140,2026-11-22,East,Grocery,Tea,6,600,Card,Delivered,
+1562,C046,2026-11-22,North,Electronics,Smartwatch,1,12000,Card,Delivered,5.0
+1563,C016,2026-11-22,South,Clothing,Jeans,1,2200,Wallet,Delivered,5.0
+1564,C053,2026-11-22,West,Home,Mug,3,400,Card,Delivered,3.0
+1565,C094,2026-11-22,East,Home,Kettle,1,3200,Cash,Delivered,4.0
+1566,C135,2026-11-22,North,Electronics,Headphones,1,3000,Wallet,Delivered,4.0
+1567,C028,2026-11-22,West,Home,Mug,1,400,Wallet,Delivered,
+1568,C035,2026-11-22,East,Clothing,Jacket,1,5500,Card,Delivered,5.0
+1569,C138,2026-11-22,South,Grocery,Rice 5kg,2,950,Card,Returned,4.0
+1570,C113,2026-11-23,West,Electronics,Charger,3,1500,Wallet,Cancelled,
+1571,C094,2026-11-23,East,Electronics,Earbuds,1,3500,Wallet,Delivered,5.0
+1572,C108,2026-11-23,South,Home,Kettle,3,3200,Card,Delivered,4.0
+1573,C137,2026-11-23,West,Electronics,Charger,2,1500,Card,Returned,1.0
+1574,C030,2026-11-23,East,Home,Mug,2,400,Wallet,Delivered,4.0
+1575,C129,2026-11-23,West,Electronics,Charger,1,1500,Card,Delivered,5.0
+1576,C028,2026-11-24,West,Clothing,T-shirt,2,1200,Wallet,Delivered,4.0
+1577,C037,2026-11-24,West,Home,Kettle,1,3200,Card,Cancelled,
+1578,C026,2026-11-24,North,Grocery,Coffee,5,900,Cash,Delivered,4.0
+1579,C067,2026-11-25,East,Grocery,Rice 5kg,3,950,Card,Delivered,2.0
+1580,C110,2026-11-25,West,Grocery,Rice 5kg,3,950,Card,Delivered,4.0
+1581,C066,2026-11-25,South,Clothing,Jeans,2,2200,Cash,Delivered,3.0
+1582,C046,2026-11-25,North,Grocery,Olive Oil,4,1800,Cash,Delivered,5.0
+1583,C108,2026-11-25,South,Home,Bedsheet,1,2500,Wallet,Delivered,4.0
+1584,C082,2026-11-25,South,Home,Bedsheet,2,2500,Cash,Cancelled,3.0
+1585,C134,2026-11-26,West,Grocery,Coffee,3,900,Wallet,Delivered,5.0
+1586,C071,2026-11-26,South,Clothing,Sneakers,2,6500,Wallet,Delivered,3.0
+1587,C042,2026-11-26,North,Home,Lamp,1,2800,Wallet,Delivered,4.0
+1588,C014,2026-11-26,South,Electronics,Smartwatch,1,12000,Wallet,Delivered,4.0
+1589,C088,2026-11-27,North,Grocery,Rice 5kg,3,950,Cash,Delivered,5.0
+1590,C144,2026-11-27,West,Home,Kettle,1,3200,Card,Delivered,5.0
+1591,C137,2026-11-27,West,Grocery,Rice 5kg,2,950,Card,Delivered,
+1592,C102,2026-11-27,East,Home,Mug,3,400,Cash,Delivered,
+1593,C061,,North,Home,Bedsheet,3,2500,Card,Delivered,4.0
+1594,C110,2026-11-27,West,Electronics,Smartwatch,1,12000,Card,Delivered,4.0
+1595,C138,2026-11-27,South,Home,Cushion,2,900,Card,Delivered,4.0
+1596,C129,2026-11-28,West,Grocery,Tea,3,600,Card,Cancelled,
+1597,C108,2026-11-28,South,Grocery,Tea,5,600,Card,Cancelled,
+1598,C145,2026-11-28,South,Grocery,Olive Oil,4,1800,Card,Delivered,5.0
+1599,C145,2026-11-28,South,Grocery,Olive Oil,5,1800,Card,Delivered,
+1600,C102,2026-11-28,East,Clothing,Socks,4,300,Wallet,Cancelled,
+1601,C144,2026-11-28,West,Clothing,T-shirt,1,1200,Card,Delivered,4.0
+1602,C096,2026-11-28,East,Home,Lamp,1,2800,Card,Delivered,5.0
+1603,C088,2026-11-28,West,Electronics,Power Bank,1,4500,Card,Delivered,
+1604,C043,2026-11-28,North,Grocery,Olive Oil,6,1800,Card,Returned,2.0
+1605,C038,2026-11-28,West,Clothing,T-shirt,2,1200,Card,Delivered,4.0
+1606,C001,2026-11-28,South,Grocery,Olive Oil,5,1800,Card,Delivered,5.0
+1607,C092,2026-11-28,South,Home,Mug,2,400,Card,Returned,2.0
+1608,C008,2026-11-29,West,Electronics,Power Bank,2,4500,Cash,Delivered,4.0
+1609,C107,2026-11-29,North,Clothing,Socks,1,300,Wallet,Delivered,
+1611,C137,2026-11-29,West,Home,Lamp,1,2800,Card,Delivered,4.0
+1612,C075,2026-11-29,South,Electronics,Charger,2,1500,Card,Delivered,5.0
+1613,C011,2026-11-29,South,Clothing,T-shirt,2,1200,Card,Delivered,4.0
+1614,C065,2026-11-29,North,Grocery,Tea,1,600,Card,Delivered,
+1615,C048,2026-11-29,North,Grocery,Rice 5kg,4,950,Card,Delivered,4.0
+1616,C144,2026-11-30,West,Clothing,T-shirt,3,1200,Wallet,Delivered,3.0
+1617,C082,,South,Home,Cushion,1,900,Card,Delivered,4.0
+1618,C999,2026-11-30,West,Grocery,Honey,3,1100,Cash,Delivered,4.0
+1619,C083,2026-11-30,North,Grocery,Olive Oil,6,1800,Cash,Delivered,
+1620,C092,2026-11-30,South,Clothing,Socks,1,300,Card,Delivered,4.0

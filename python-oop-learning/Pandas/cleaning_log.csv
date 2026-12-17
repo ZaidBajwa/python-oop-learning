@@ -1,0 +1,8 @@
+Rule,Rows Before,Rows After,Changed/Removed
+Remove exact duplicates,632,620,12
+Convert unit_price to numeric,620,620,620
+Standardize region,620,620,24
+Standardize payment methods,620,620,18
+Standardize order dates,620,620,615
+Fix invalid ratings,620,620,3
+Reject invalid records,620,608,12
